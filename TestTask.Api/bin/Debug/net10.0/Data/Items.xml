@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item>
+    <Id>1</Id>
+    <Title>Introduction to C# Programming</Title>
+    <Category>Books</Category>
+    <Description>A comprehensive guide to C# and .NET development for beginners and intermediate developers.</Description>
+    <Author>Jane Smith</Author>
+    <Year>2023</Year>
+  </Item>
+  <Item>
+    <Id>2</Id>
+    <Title>ASP.NET Core Web API</Title>
+    <Category>Books</Category>
+    <Description>Building RESTful services with ASP.NET Core 8.</Description>
+    <Author>John Doe</Author>
+    <Year>2024</Year>
+  </Item>
+  <Item>
+    <Id>3</Id>
+    <Title>Frontend Web Development</Title>
+    <Category>Books</Category>
+    <Description>HTML, CSS and JavaScript fundamentals for modern web applications.</Description>
+    <Author>Alice Johnson</Author>
+    <Year>2023</Year>
+  </Item>
+  <Item>
+    <Id>4</Id>
+    <Title>Visual Studio Mastery</Title>
+    <Category>Guides</Category>
+    <Description>Tips and tricks for productive development in Microsoft Visual Studio.</Description>
+    <Author>Bob Williams</Author>
+    <Year>2024</Year>
+  </Item>
+  <Item>
+    <Id>5</Id>
+    <Title>XML and Data Processing</Title>
+    <Category>Guides</Category>
+    <Description>Working with XML files in .NET applications.</Description>
+    <Author>Jane Smith</Author>
+    <Year>2022</Year>
+  </Item>
+  <Item>
+    <Id>6</Id>
+    <Title>RESTful API Design</Title>
+    <Category>Guides</Category>
+    <Description>Best practices for designing and implementing REST APIs.</Description>
+    <Author>John Doe</Author>
+    <Year>2023</Year>
+  </Item>
+</Items>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to C# Programming",
+    "category": "Books",
+    "description": "A comprehensive guide to C# and .NET development for beginners and intermediate developers.",
+    "author": "Jane Smith",
+    "year": 2023
+  },
+  {
+    "id": 2,
+    "title": "ASP.NET Core Web API",
+    "category": "Books",
+    "description": "Building RESTful services with ASP.NET Core 8.",
+    "author": "John Doe",
+    "year": 2024
+  },
+  {
+    "id": 3,
+    "title": "Frontend Web Development",
+    "category": "Books",
+    "description": "HTML, CSS and JavaScript fundamentals for modern web applications.",
+    "author": "Alice Johnson",
+    "year": 2023
+  },
+  {
+    "id": 4,
+    "title": "Visual Studio Mastery",
+    "category": "Guides",
+    "description": "Tips and tricks for productive development in Microsoft Visual Studio.",
+    "author": "Bob Williams",
+    "year": 2024
+  },
+  {
+    "id": 5,
+    "title": "XML and Data Processing",
+    "category": "Guides",
+    "description": "Working with XML files in .NET applications.",
+    "author": "Jane Smith",
+    "year": 2022
+  },
+  {
+    "id": 6,
+    "title": "RESTful API Design",
+    "category": "Guides",
+    "description": "Best practices for designing and implementing REST APIs.",
+    "author": "John Doe",
+    "year": 2023
+  }
+]
